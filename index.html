@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Estadística & Geografía </title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Matemática & Geografía — Población Argentina (Censo 2022)</h1>
+    <p class="sub">Datos oficiales y explicaciones básicas de estadística aplicadas a la población</p>
+  </header>
+
+  <main>
+    <section class="fuentes">
+      <h2>Fuentes principales</h2>
+      <ul>
+        <li>Censo nacional 2022 — resultados oficiales (INDEC / Censo Nacional). Referencias en la página: población total y estructura por edad y sexo.</li>
+      </ul>
+
+    <section>
+      <h2>¿Qué es la estadística?</h2>
+      <p>La <strong>estadística</strong> es una rama de la <strong>matemática</strong> que estudia métodos para recoger, organizar, representar y analizar datos, con el objetivo de extraer conclusiones y tomar decisiones.</p>
+    </section>
+
+    <section>
+      <h2>Población y muestra</h2>
+      <p><strong>Población:</strong> conjunto total de individuos que se estudian (por ejemplo, toda la población de Argentina).<br>
+         <strong>Muestra:</strong> subconjunto representativo extraído de la población para estudiar sus características.</p>
+    </section>
+
+    <section>
+      <h2>Variables y tipos</h2>
+      <ul>
+        <li><strong>Cuantitativas:</strong> numéricas (p. ej. edad, población por provincia).</li>
+        <li><strong>Cualitativas:</strong> categorías (p. ej. provincia, sexo, región).</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Datos oficiales (Censo 2022) — cifras clave</h2>
+      <p><strong>Población total (Censo 2022):</strong> 46 044 703 (resultados del Censo Nacional 2022).</p>
+
+      <p><strong>Distribución por grandes grupos de edad (Argentina, 2022):</strong></p>
+      <ul>
+        <li>0–14 años: <strong>22%</strong> de la población.</li>
+        <li>15–64 años: <strong>~66%</strong> de la población.</li>
+        <li>65 años y más: <strong>11.9% (≈12%)</strong>. Proyecciones indican aumento del porcentaje de 65+ en próximas décadas.</li>
+      </ul>
+
+      <p><strong>Sexo:</strong> hay más mujeres que varones en el total nacional (≈107 mujeres por cada 100 varones).</p>
+
+      <h3>Tasa de crecimiento intercensal (2010 → 2022)</h3>
+      <p>Según la publicación oficial, la población creció aproximadamente un <strong>14.4%</strong> entre 2010 y 2022 (intercensal). Cálculo de tasa anual promedio (aprox.):</p>
+      <pre class="calc">Tasa total = 14.4%   → Tasa anual promedio ≈ ( (1 + 0.144)^(1/12) - 1 ) ≈ 1.12% anual</pre>
+      <p>Fuente: análisis intercensal del gobierno/INDEC. </p>
+    </section>
+    <section>
+      <h2>Población por provincias (ejemplo: top 6)</h2>
+      <p>Se muestran las 6 jurisdicciones con mayor población (valores censales 2022): Provincia de Buenos Aires, CABA, Córdoba, Santa Fe, Mendoza, Tucumán.</p>
+
+      <div class="chart barras-provincias" aria-hidden="false">
+        <div class="renglon">
+          <div class="label">PBA</div>
+          <div class="bar" style="--w:17.52">17,523,996</div>
+        </div>
+        <div class="renglon">
+          <div class="label">Córdoba</div>
+          <div class="bar" style="--w:3.84">3,840,905</div>
+        </div>
+        <div class="renglon">
+          <div class="label">Santa Fe</div>
+          <div class="bar" style="--w:3.54">3,544,908</div>
+        </div>
+        <div class="renglon">
+          <div class="label">CABA</div>
+          <div class="bar" style="--w:3.12">3,121,707</div>
+        </div>
+        <div class="renglon">
+          <div class="label">Mendoza</div>
+          <div class="bar" style="--w:2.04">2,043,540</div>
+        </div>
+        <div class="renglon">
+          <div class="label">Tucumán</div>
+          <div class="bar" style="--w:1.73">1,731,820</div>
+        </div>
+      </div>
+      <p class="nota">Interpretación rápida: la Provincia de Buenos Aires concentra una proporción muy grande de la población nacional — concentración típica en países con un gran centro urbano/pampeano.</p>
+    </section>
+
+    <section>
+      <h2>Pirámide simplificada (grandes grupos de edad)</h2>
+      <p>Esta pirámide usa los tres grandes grupos (0–14, 15–64, 65+). Representa la participación porcentual de cada grupo.</p>
+
+      <div class="piramide">
+        <div class="lado izquierda">
+          <div class="segment" style="--size:22">0–14<br><span>22%</span></div>
+          <div class="segment" style="--size:66">15–64<br><span>~66%</span></div>
+          <div class="segment" style="--size:12">65+<br><span>11.9%</span></div>
+        </div>
+        <div class="centro">Pirámide</div>
+        <div class="lado derecha">
+          <div class="segment" style="--size:22">0–14<br><span>22%</span></div>
+          <div class="segment" style="--size:66">15–64<br><span>~66%</span></div>
+          <div class="segment" style="--size:12">65+<br><span>11.9%</span></div>
+        </div>
+      </div>
+
+      <p class="interpret">Interpretación: una participación del 65–66% en edad de trabajar con un 12% de 65+ muestra una población que ya está en transición demográfica (menor proporción de niños que décadas atrás y aumento relativo de adultos mayores). Esto es señal de envejecimiento poblacional. Proyecciones oficiales estiman un aumento del % de 65+ durante las próximas décadas.</p>
+    </section>
+
+    <section>
+      <h2>Ejemplo práctico (Matemática): calificaciones — tabla de frecuencia y medidas</h2>
+      <p>Supongamos las calificaciones (n=10): <em>8,6,7,9,8,10,6,7,8,9</em></p>
+
+      <h3>Tabla de frecuencia</h3>
+      <table class="freq">
+        <thead><tr><th>Calificación</th><th>Frecuencia (f)</th></tr></thead>
+        <tbody>
+          <tr><td>6</td><td>2</td></tr>
+          <tr><td>7</td><td>2</td></tr>
+          <tr><td>8</td><td>3</td></tr>
+          <tr><td>9</td><td>2</td></tr>
+          <tr><td>10</td><td>1</td></tr>
+        </tbody>
+      </table>
+
+      <div class="graf-calif">
+        <h3>Gráfico de barras (calificaciones)</h3>
+        <div class="barras-calif">
+          <div class="b" style="--h:2">6</div>
+          <div class="b" style="--h:2">7</div>
+          <div class="b" style="--h:3">8</div>
+          <div class="b" style="--h:2">9</div>
+          <div class="b" style="--h:1">10</div>
+        </div>
+      </div>
+
+      <h3>Medidas de tendencia central (con cálculos)</h3>
+      <ul class="medidas">
+        <li><strong>Media (promedio):</strong> (8+6+7+9+8+10+6+7+8+9) ÷ 10 = 78 ÷ 10 = <strong>7.8</strong></li>
+        <li><strong>Mediana:</strong> ordenar: 6,6,7,7,8,8,8,9,9,10 → mediana = promedio 5º y 6º = (8+8)/2 = <strong>8</strong></li>
+        <li><strong>Moda:</strong> valor que más se repite = <strong>8</strong></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Interpretación (geografía y sociedad)</h2>
+      <p>Al observar la estructura por edad y la concentración poblacional en determinadas provincias se pueden interpretar fenómenos como:</p>
+      <ul>
+        <li><strong>Envejecimiento:</strong> aumento relativo de mayores de 65. Implica desafíos para salud, pensiones y servicios.</li>
+        <li><strong>Migración interna:</strong> crecimiento más rápido de periferias urbanas y algunas provincias sugiere movimientos internos hacia áreas con mayor empleo o vivienda.</li>
+        <li><strong>Recesión demográfica (potencial):</strong> si la natalidad baja y la población envejece, habrá menos población joven en el futuro; esto altera mercado laboral y demanda educativa.</li>
+      </ul>
+      <p>Las proyecciones oficiales muestran tendencia al aumento de la proporción de 65+ durante 2022–2040.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Página educativa. Datos tomados de Censo Nacional 2022.</p>
+    <p>Maca Oviedo,Fer Torres,Magi Guzman,Mili Gonzalez</p>
+  </footer>
+</body>
+</html>
